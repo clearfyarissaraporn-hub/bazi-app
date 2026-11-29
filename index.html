@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ปาจื้อ ฉัน / โลก</title>
 <meta name="theme-color" content="#1C1B1A">
-<meta name="description" content="ปาจื้อพื้นฐาน วิเคราะห์ธาตุ ดวงรายปีรายเดือน 2026–2050 ฝั่งตัวเองและฝั่งโลก">
+<meta name="description" content="ปาจื้อพื้นฐาน วิเคราะห์ธาตุ ดวงรายปีรายเดือน ดวงความสัมพันธ์ 2026–2050 ฝั่งตัวเองและฝั่งโลก">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -26,9 +26,9 @@ main.wrap{display:flex;flex-direction:column;gap:14px;padding-top:14px;padding-b
 .who{display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;min-height:48px;text-align:left}
 .avatar{width:42px;height:42px;border-radius:21px;background:var(--ink);color:var(--bg);display:inline-flex;align-items:center;justify-content:center;font-weight:600;font-size:18px;flex:none}
 .who-t{display:flex;flex-direction:column;line-height:1.3}.who-t small{color:var(--muted);font-size:13px}
-.seg{display:grid;grid-template-columns:repeat(4,1fr);background:var(--nb);border-radius:14px;padding:4px;gap:4px}
+.seg{display:grid;grid-template-columns:repeat(5,1fr);background:var(--nb);border-radius:14px;padding:4px;gap:4px}
 .seg button{height:42px;border:0;border-radius:10px;background:none;color:var(--muted);font-weight:500}
-.seg button.on{background:#fff;font-weight:600}.seg button{font-size:14px}.seg .on.me,.seg .on.profile,.seg .on.day{color:var(--fire)}.seg .on.world{color:var(--indigo)}
+.seg button.on{background:#fff;font-weight:600}.seg button{font-size:13px;padding:0 2px}.seg .on.me,.seg .on.profile,.seg .on.day{color:var(--fire)}.seg .on.world{color:var(--indigo)}.seg .on.pair{color:#B8456B}
 h2{font-size:17px;font-weight:600;margin:6px 0 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
 .card.soft{background:var(--bg)}
@@ -141,6 +141,98 @@ footer.fine{border-top:1px solid var(--line);padding-top:12px}
 .cday.today{box-shadow:inset 0 0 0 2px var(--fire)}.cday.sel{outline:2px solid var(--ink);outline-offset:-2px}
 .wide{width:100%}
 :focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.pr .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.pr .muted{color:var(--muted);font-size:14px}
+.pr .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.pr .chip{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:500}
+.pr .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pr .chip.add{border-style:dashed;color:var(--rose);border-color:var(--rose)}
+.pr .phero{text-align:center;padding:18px 14px;background:linear-gradient(180deg,#fff,#FBF1F3)}
+.pr .ppair{display:flex;align-items:center;justify-content:center;gap:14px}
+.pr .av{width:56px;height:56px;border-radius:28px;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:22px}
+.pr .av.b{background:var(--rose)}
+.pr .ring{position:relative;width:132px;height:132px;margin:10px auto 4px}
+.pr .ring b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:34px;line-height:1.1}
+.pr .ring b small{font-size:13px;font-weight:500;color:var(--muted)}
+.pr .pill{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;font-weight:600}
+.pr .good{background:var(--gb);color:var(--gf)}
+.pr .mid{background:var(--mb);color:var(--mf)}
+.pr .care{background:var(--db);color:var(--df)}
+.pr .pdim{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;min-height:64px}
+.pr .pdim .ptop{display:flex;align-items:center;gap:10px}
+.pr .pdim .ic{font-size:22px}
+.pr .pdim .t{flex:1;min-width:0;line-height:1.3}
+.pr .pdim .t small{display:block;color:var(--muted);font-size:13px}
+.pr .bar{height:8px;background:var(--nb);border-radius:6px;margin:10px 0 6px;overflow:hidden}
+.pr .bar i{display:block;height:100%;border-radius:6px}
+.pr .bar i.good{background:#3F9A5D}
+.pr .bar i.mid{background:#D3A12A}
+.pr .bar i.care{background:#C9573D}
+.pr .more{color:var(--rose);font-size:13px;font-weight:500}
+.pr .yrs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.pr .y{border-radius:12px;padding:8px 2px;text-align:center;font-size:13px;line-height:1.3}
+.pr .y b{display:block;font-size:15px}
+.pr .y.both{background:var(--gb);color:var(--gf)}
+.pr .y.ok{background:var(--nb)}
+.pr .y.one{background:var(--mb);color:var(--mf)}
+.pr .y.care{background:var(--db);color:var(--df)}
+.pr .plg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--muted);margin-top:8px}
+.pr .plg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}
+.pr .pick{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-height:64px}
+.pr .pick .pk{flex:1;min-width:0;line-height:1.3}
+.pr .pick small{display:block;color:var(--muted);font-size:12px}
+.pr .pick b{font-size:16px}
+.pr .pick .car{color:var(--rose);font-size:18px}
+.pr .opt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 14px;min-height:52px;margin-bottom:8px}
+.pr .opt.on{border-color:var(--rose);background:#FBF1F3;font-weight:600}
+.pr .opt span:last-child{margin-left:auto;color:var(--rose)}
+.pr .pg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.pr .pg button{border:0;border-radius:12px;min-height:58px;padding:4px 2px;line-height:1.25;font-size:13px}
+.pr .pg button b{display:block;font-size:15px}
+.pr .pg .best{background:#D3EBD9;color:#14502A;outline:2px solid #3F9A5D}
+.pr .pg .ok{background:var(--nb);color:#4A463F}
+.pr .pg .avoid{background:var(--db);color:var(--df)}
+.pr .tabs{display:grid;grid-template-columns:repeat(3,1fr);background:var(--nb);border-radius:14px;padding:4px;gap:4px;position:sticky;top:0;z-index:4}
+.pr .tabs button{height:42px;border:0;border-radius:10px;background:none;color:var(--muted);font-weight:500;font-size:14px}
+.pr .tabs button.on{background:#fff;color:var(--rose);font-weight:600}
+.pr .yr{display:grid;grid-template-columns:50px 1fr auto;gap:8px;align-items:center;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 10px;min-height:56px}
+.pr .yr b{font-size:16px;line-height:1.1}
+.pr .yr small{display:block;color:var(--muted);font-size:12px}
+.pr .mb{height:6px;background:var(--nb);border-radius:4px;margin:3px 0;overflow:hidden}
+.pr .mb i{display:block;height:100%;border-radius:4px}
+.pr .up{background:#D3EBD9;color:#14502A}
+.pr .good{background:var(--gb);color:var(--gf)}
+.pr .ok{background:var(--nb);color:#4A463F}
+.pr .lop,.pr .watch{background:var(--mb);color:var(--mf)}
+.pr .tense{background:var(--db);color:var(--df)}
+.pr .tag{font-size:12px;padding:2px 8px;border-radius:999px;font-weight:600;white-space:nowrap}
+.pr table.otb{width:100%;border-collapse:collapse;text-align:center;font-size:15px}
+.pr table.otb td,.pr table.otb th{border:1px solid var(--line);padding:8px 4px}
+.pr table.otb th{background:var(--nb);font-weight:500;font-size:13px}
+.pr .rl{display:flex;gap:8px;align-items:flex-start;margin:8px 0;font-size:14px}
+.pr .rl i{font-style:normal;flex:none;width:26px;height:26px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:14px}
+.pr .seg2{display:flex;gap:6px;flex-wrap:wrap}
+.pr .seg2 button{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:14px}
+.pr .seg2 button.on{background:var(--rose);color:#fff;border-color:var(--rose)}
+.pr table.tp{width:100%;border-collapse:collapse;font-size:14px}
+.pr table.tp td,.pr table.tp th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+.pr table.tp th{color:var(--muted);font-weight:500;font-size:13px}
+.pr /* popup */
+.ov{position:fixed;inset:0;background:rgba(28,27,26,.45);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.pr.sheet{background:var(--bg);width:100%;max-width:560px;max-height:88vh;overflow:auto;border-radius:22px 22px 0 0;padding:8px 18px 28px;animation:up .22s ease-out}
+.pr .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pr .btn{width:100%;min-height:52px;border:0;border-radius:14px;background:var(--rose);color:#fff;font-weight:600;margin-top:16px}
+.pr .btn.ghost{background:var(--nb);color:var(--ink);margin-top:8px}
+.pr .cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.pr .cmp div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.pr .cmp b{display:block;font-size:22px}
+.pr .cmp small{color:var(--muted);font-size:13px}
+.pr.sheet p{margin:8px 0}
+.pr.sheet ul{padding-left:20px;margin:6px 0}
+.pr.sheet li{margin:4px 0}
+.pr{--rose:#B8456B;display:flex;flex-direction:column;gap:14px}.pr .note{font-size:13px;color:var(--muted)}.pr .btn{background:var(--rose)}.pr .btn.ghost{background:var(--nb);color:var(--ink);margin-top:8px}.pr .phero h1{font-size:18px}
+.sheet.pr{gap:10px}.sheet.pr .x{align-self:flex-end;width:40px;height:40px;border:0;background:var(--nb);border-radius:20px;font-size:16px;flex:none}.sheet.pr .grab{width:44px;height:5px;border-radius:3px;background:var(--line);align-self:center;flex:none}.sheet.pr h2{margin:0}.pr .opt span:only-child{margin:0}.sheet.pr > .tag,.sheet.pr > .pill{align-self:flex-start}.sheet.pr .btn{margin-top:12px}
+
 </style>
 </head>
 <body>
@@ -610,6 +702,205 @@ function monthFor(R, ms) {
   return R.monthly.find((m) => Date.parse(m.start) <= ms && ms < Date.parse(m.end)) ?? null;
 }
 
+const PAIR = (() => {
+// compat.mjs — วิเคราะห์ความเข้ากันของคู่ (ปาจื้อ) v0.1 preview
+
+const mod = (a, n) => ((a % n) + n) % n;
+const S_EL = [0,0,1,1,2,2,3,3,4,4];
+const ELK = ['wood','fire','earth','metal','water'];
+const ANIMAL = ['หนู','วัว','เสือ','กระต่าย','มังกร','งู','ม้า','แพะ','ลิง','ไก่','หมา','หมู'];
+const SIX = [[0,1],[2,11],[3,10],[4,9],[5,8],[6,7]];
+const HARM = [[0,7],[1,6],[2,5],[3,4],[8,11],[9,10]];
+const TRINE = [[8,0,4],[11,3,7],[2,6,10],[5,9,1]];
+const PUNISH = [[2,5],[5,8],[2,8],[1,10],[10,7],[1,7],[0,3]];
+const has = (arr, a, b) => arr.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
+const inTrine = (a, b) => TRINE.some((t) => t.includes(a) && t.includes(b));
+
+function branchRel(a, b) {
+  if (a === b) return { code: 'SAME', s: 0.5, th: 'กิ่งเดียวกัน' };
+  if (has(SIX, a, b)) return { code: 'SIX', s: 2, th: '六合 ผสานกันลงตัว' };
+  if (mod(a - b, 12) === 6) return { code: 'CLASH', s: -2, th: '沖 ชนกัน' };
+  if (has(HARM, a, b)) return { code: 'HARM', s: -1.2, th: '害 กระทบกระทั่งเบาๆ' };
+  if (has(PUNISH, a, b)) return { code: 'PUNISH', s: -1, th: '刑 ขัดแย้งแบบเสียดสี' };
+  if (inTrine(a, b)) return { code: 'TRINE', s: 1.5, th: '三合 ไปทางเดียวกัน' };
+  return { code: 'NONE', s: 0, th: 'ไม่มีแรงเด่น' };
+}
+function stemRel(a, b) {
+  const d = mod(a - b, 10), ea = S_EL[a], eb = S_EL[b];
+  if (d === 5) return { code: 'COMBINE', s: 2, th: `${STEMS[a]}${STEMS[b]}合 ดึงดูดกันเป็นพิเศษ` };
+  if (d === 6) return { code: 'CLASH', s: -1.5, th: `${STEMS[a]}${STEMS[b]}冲 ปะทะกันตรงๆ` };
+  if (ea === eb) return { code: 'SAME', s: 0.6, th: 'ธาตุเดียวกัน เข้าใจง่ายแต่แข่งกันได้' };
+  if (mod(eb - ea, 5) === 1) return { code: 'GEN_OUT', s: 0.8, th: `${EL_TH[ELK[ea]]}ให้พลัง${EL_TH[ELK[eb]]}` };
+  if (mod(ea - eb, 5) === 1) return { code: 'GEN_IN', s: 1.2, th: `${EL_TH[ELK[eb]]}หนุน${EL_TH[ELK[ea]]}` };
+  if (mod(eb - ea, 5) === 2) return { code: 'CTRL_OUT', s: -0.3, th: `${EL_TH[ELK[ea]]}คุม${EL_TH[ELK[eb]]}` };
+  return { code: 'CTRL_IN', s: -0.5, th: `${EL_TH[ELK[eb]]}คุม${EL_TH[ELK[ea]]}` };
+}
+const lvl = (v) => (v >= 66 ? 'good' : v >= 45 ? 'mid' : 'care');
+const LVL_TH = { good: 'เข้ากันดี', mid: 'กลางๆ', care: 'ต้องปรับเข้าหากัน' };
+const pct = (s, lo, hi) => Math.round(Math.max(0, Math.min(100, ((s - lo) / (hi - lo)) * 100)));
+
+function fillScore(A, B) {
+  // ธาตุของ B ช่วยเติมสิ่งที่ A ต้องการแค่ไหน (fav -2..2)
+  let v = 0;
+  B.elementPct.forEach((p, e) => { v += (p / 100) * A.fav[e]; });
+  return v; // ≈ -2..2
+}
+const topEls = (C, n = 2) => C.elementPct.map((p, e) => [e, p]).sort((a, b) => b[1] - a[1]).slice(0, n).map(([e]) => EL_TH[ELK[e]]);
+
+const TYPES = {
+  friend: { th: 'เพื่อน', icon: '🤝', w: [0.35, 0.10, 0.20, 0.20, 0.15], tail: 'เรื่องความสบายใจเวลาอยู่ด้วยกัน ความเชื่อใจ และการแบ่งเวลา' },
+  family: { th: 'ครอบครัว (พ่อแม่/ลูก)', icon: '🏡', w: [0.20, 0.10, 0.25, 0.20, 0.25], tail: 'เรื่องการดูแล ความคาดหวัง และการสื่อสารระหว่างวัย' },
+  sibling: { th: 'พี่น้อง', icon: '👫', w: [0.30, 0.10, 0.20, 0.20, 0.20], tail: 'เรื่องการแบ่งปัน การแข่งขัน และการพึ่งพากัน' },
+  partner: { th: 'แฟน/คนคุย', icon: '💞', w: [0.22, 0.28, 0.12, 0.25, 0.13], tail: 'เรื่องความผูกพัน การปรับตัว และจังหวะชีวิตคู่' },
+  spouse: { th: 'สามี/ภรรยา', icon: '💍', w: [0.20, 0.30, 0.10, 0.25, 0.15], tail: 'เรื่องบ้าน เงิน ครอบครัว และการเดินไปด้วยกันระยะยาว' },
+  partner_biz: { th: 'หุ้นส่วนธุรกิจ', icon: '💼', w: [0.30, 0.10, 0.10, 0.30, 0.20], tail: 'เรื่องเงิน การแบ่งบทบาท และการตัดสินใจร่วมกัน' },
+  rival: { th: 'ศัตรู/คู่แข่ง', icon: '⚔️', w: [0.35, 0.10, 0.20, 0.20, 0.15], tail: 'เรื่องจังหวะที่ใครได้เปรียบ และวิธีรับมือ' },
+};
+function compat(pa, pb, type = 'partner') {
+  const A = natalChart(pa), B = natalChart(pb);
+  const dA = A.pillars.day, dB = B.pillars.day;
+  const st = stemRel(dA[0], dB[0]);
+  const palace = branchRel(dA[1], dB[1]);
+  const yr = branchRel(A.pillars.year[1], B.pillars.year[1]);
+  const fAB = fillScore(A, B), fBA = fillScore(B, A);
+  const dims = [];
+  dims.push({ id: 'heart', icon: '💞', title: 'นิสัยใจคอ', sub: 'ก้านวัน (ตัวตน)', score: pct(st.s, -1.5, 2), rel: st.th,
+    a: `${STEMS[dA[0]]} ${EL_TH[ELK[S_EL[dA[0]]]]}`, b: `${STEMS[dB[0]]} ${EL_TH[ELK[S_EL[dB[0]]]]}`, code: st.code });
+  dims.push({ id: 'palace', icon: '🏠', title: 'ความลงตัวในบ้านใจ', sub: 'กิ่งวัน (วังคู่ครอง)', score: pct(palace.s, -2, 2), rel: palace.th,
+    a: `${BRANCHES[dA[1]]} ${ANIMAL[dA[1]]}`, b: `${BRANCHES[dB[1]]} ${ANIMAL[dB[1]]}`, code: palace.code });
+  dims.push({ id: 'zodiac', icon: '🐲', title: 'ปีนักษัตร', sub: 'ภาพรวมสังคม/ครอบครัว', score: pct(yr.s, -2, 2), rel: yr.th,
+    a: ANIMAL[A.pillars.year[1]], b: ANIMAL[B.pillars.year[1]], code: yr.code });
+  dims.push({ id: 'fill', icon: '🌿', title: 'ธาตุเติมกัน', sub: 'ช่วยเติมสิ่งที่อีกฝ่ายขาด', score: pct(fAB + fBA, -2, 2), rel:
+    `เขาเติมคุณ ${fAB >= 0.3 ? 'ได้ดี' : fAB <= -0.3 ? 'ไม่ค่อยตรง' : 'พอได้'} · คุณเติมเขา ${fBA >= 0.3 ? 'ได้ดี' : fBA <= -0.3 ? 'ไม่ค่อยตรง' : 'พอได้'}`,
+    a: topEls(A).join('+'), b: topEls(B).join('+'), code: 'FILL', fAB, fBA });
+  // บทบาทดาวคู่ครอง: ธาตุของ B ในผัง A
+  const eB = S_EL[dB[0]];
+  const role = Object.entries(A.roles).find(([, e]) => e === eB)[0];
+  const ROLE = { officer: ['ดาวคู่ครองหญิง→ชาย (官) มั่นคง มีกรอบ', 1], wealth: ['ดาวคู่ครองชาย→หญิง (財) ดูแลเกื้อกูล', 1], resource: ['ธาตุหนุน (印) ให้ความอุ่นใจ', 1.2], output: ['ธาตุแสดงออก (食傷) สนุก ได้ใช้ความสามารถ', 0.5], companion: ['ธาตุเพื่อน (比劫) เหมือนเพื่อนคู่คิด', 0.4] };
+  let rs = ROLE[role][1];
+  if (type === 'partner' || type === 'spouse') {
+    if (role === 'wealth' && pa.gender === 'F') rs = 0.3; // หญิง: 財 ไม่ใช่ดาวสามี
+    if (role === 'officer' && pa.gender === 'M') rs = 0.3;
+  } else rs = { resource: 1.2, companion: 1.0, output: 0.8, officer: 0.7, wealth: 0.7 }[role];
+  dims.push({ id: 'role', icon: '⭐', title: 'บทบาทของเขาในดวงคุณ', sub: 'ดาวคู่ครอง', score: pct(rs, 0, 1.4), rel: ROLE[role][0], a: role, b: '', code: 'ROLE', roleKey: role });
+  const W = (TYPES[type] || TYPES.partner).w;
+  let overall = Math.round(dims.reduce((t, d, i) => t + d.score * W[i], 0));
+  if (type === 'rival') overall = 100 - overall; // ยิ่งสูง ยิ่งปะทะกันมาก
+  dims.forEach((d) => { d.level = lvl(d.score); d.level_th = LVL_TH[d.level]; });
+  // ปีที่ดวงทั้งคู่ดี/ระวังพร้อมกัน 2026-2035
+  const RA = reading(pa), RB = reading(pb);
+  const years = RA.annual.filter((y) => y.year <= 2035).map((y, i) => {
+    const b = RB.annual.find((z) => z.year === y.year);
+    return { year: y.year, animal: y.animal, a: y.me.tag, b: b.me.tag };
+  }).map((y) => ({ ...y, tag: y.a === 'support' && y.b === 'support' ? 'both' : y.a === 'caution' && y.b === 'caution' ? 'care' : y.a === 'caution' || y.b === 'caution' ? 'one' : 'ok' }));
+  const lv = type === 'rival' ? (overall >= 55 ? 'care' : overall >= 40 ? 'mid' : 'good') : lvl(overall);
+  const lth = type === 'rival' ? { care: 'ปะทะกันแรง', mid: 'ขัดกันบ้าง', good: 'ปะทะน้อย' }[lv] : LVL_TH[lv];
+  const adv = st.code === 'CTRL_OUT' ? 'A' : st.code === 'CTRL_IN' ? 'B' : null; // ใครคุมธาตุอีกฝ่าย
+  return { type, adv, overall, level: lv, level_th: lth, dims, years,
+    A: { name: pa.name, pillars: A.pillars, useful: A.useful, pct: A.elementPct }, B: { name: pb.name, pillars: B.pillars, useful: B.useful, pct: B.elementPct } };
+}
+
+// ------------------------------------------------------------ ดวงซ้อน (overlay)
+const POS = ['year', 'month', 'day', 'hour'];
+function overlay(pa, pb) {
+  const A = natalChart(pa), B = natalChart(pb);
+  const cells = [];
+  for (const i of POS) for (const j of POS) {
+    const a = A.pillars[i], b = B.pillars[j];
+    if (!a || !b) continue;
+    const r = branchRel(a[1], b[1]);
+    if (r.code !== 'NONE' && !(r.code === 'SAME' && i !== j)) cells.push({ i, j, a: BRANCHES[a[1]], b: BRANCHES[b[1]], code: r.code, th: r.th });
+  }
+  const stems = [];
+  for (const i of POS) for (const j of POS) {
+    const a = A.pillars[i], b = B.pillars[j];
+    if (!a || !b) continue;
+    const r = stemRel(a[0], b[0]);
+    if (r.code === 'COMBINE' || r.code === 'CLASH') stems.push({ i, j, code: r.code, th: r.th });
+  }
+  return { A: A.pillars, B: B.pillars, cells, stems };
+}
+
+// ------------------------------------------------------------ ปีต่อปี
+const TV = { support: 1, neutral: 0, caution: -1 };
+function timeline(pa, pb, type = 'partner', to = 2050) {
+  const A = natalChart(pa), B = natalChart(pb), RA = reading(pa), RB = reading(pb);
+  const dA = A.pillars.day[1], dB = B.pillars.day[1], natalClash = branchRel(dA, dB).code === 'CLASH';
+  let prevLA = null, prevLB = null;
+  const out = [];
+  for (const ya of RA.annual) {
+    if (ya.year > to) break;
+    const yb = RB.annual.find((z) => z.year === ya.year);
+    const yBr = BRANCHES.indexOf(ya.pillar[1]);
+    const ev = [];
+    let pts = 0;
+    const chk = (who, d, tag) => {
+      const r = branchRel(yBr, d);
+      if (r.code === 'CLASH') { ev.push({ who, code: 'CLASH', th: `ปีนี้ชนวังคู่ครองของ ${who} (${BRANCHES[yBr]}${BRANCHES[d]}沖)` }); pts -= 1.5; }
+      else if (r.code === 'SIX') { ev.push({ who, code: 'SIX', th: `ปีนี้ผสานวังคู่ครองของ ${who} (${BRANCHES[yBr]}${BRANCHES[d]}合)` }); pts += 1.2; }
+      else if (r.code === 'HARM') { ev.push({ who, code: 'HARM', th: `ปีนี้กระทบเบาๆ กับวังคู่ครองของ ${who}` }); pts -= 0.6; }
+    };
+    chk(pa.name, dA); chk(pb.name, dB);
+    const ra = branchRel(yBr, dA), rb = branchRel(yBr, dB);
+    if (natalClash && (ra.code === 'SIX' || rb.code === 'SIX')) { ev.push({ who: 'ทั้งคู่', code: 'MEDIATE', th: 'ปีนี้มีตัวกลางช่วยคลายแรงชนของวังคู่ครอง' }); pts += 1; }
+    if (ra.code === 'TRINE' && rb.code === 'TRINE') { ev.push({ who: 'ทั้งคู่', code: 'TRINE', th: 'ปีนี้ดึงทั้งสองฝ่ายไปทางเดียวกัน (三合)' }); pts += 1; }
+    const a = ya.me, b = yb.me;
+    pts += TV[a.tag] + TV[b.tag];
+    const lop = (a.tag === 'support' && b.tag === 'caution') || (a.tag === 'caution' && b.tag === 'support');
+    let state = pts >= 2.5 ? 'up' : pts >= 0.8 ? 'good' : pts <= -2 ? 'tense' : pts <= -0.8 ? 'watch' : 'ok';
+    if (lop && state !== 'tense') state = 'lop';
+    const diff = a.score - b.score;
+    const ladv = Math.abs(diff) >= 2 ? (diff > 0 ? 'A' : 'B') : null;
+    const shift = [];
+    if (prevLA && prevLA !== ya.luck_pillar) shift.push(pa.name);
+    if (prevLB && prevLB !== yb.luck_pillar) shift.push(pb.name);
+    prevLA = ya.luck_pillar; prevLB = yb.luck_pillar;
+    const pick = (k) => ({ a: ya.topics[k]?.label_th, b: yb.topics[k]?.label_th, ac: ya.topics[k]?.code, bc: yb.topics[k]?.code });
+    out.push({ year: ya.year, pillar: ya.pillar, animal: ya.animal, a: { tag: a.tag, label: a.label_th, score: a.score, note: a.note_th, luck: ya.luck_pillar, factors: a.factors.slice(0, 3).map((f) => f.th), health: ya.topics.health?.label_th }, b: { tag: b.tag, label: b.label_th, score: b.score, note: b.note_th, luck: yb.luck_pillar, factors: b.factors.slice(0, 3).map((f) => f.th), health: yb.topics.health?.label_th },
+      ev, pts: Math.round(pts * 10) / 10, state, lop, adv: ladv, shift,
+      topics: { work: pick('work'), money: pick('money'), health: pick('health'), home: pick('home'), travel: pick('travel'), business: pick('business') } });
+  }
+  return out;
+}
+
+// ------------------------------------------------------------ ปฏิทินตัดสินใจ
+const EVENTS = {
+  move_in: { th: 'ย้ายมาอยู่ด้วยกัน / ย้ายบ้าน', icon: '🏠', types: ['partner', 'spouse', 'family', 'sibling'],
+    items: { home: { move: 2, improve: 1, stay: 0, forced: -2 }, health: { good: 0.5, watch: 0, caution: -1.5 }, work: { pressure: -1, steady: 0, rise: 0.5 } }, ev: 1 },
+  house: { th: 'ซื้อบ้าน / ของชิ้นใหญ่ร่วมกัน', icon: '🏡', types: ['partner', 'spouse', 'family', 'sibling'],
+    items: { money: { in: 2, keep: 1, leak: -2 }, home: { improve: 1, stay: 0.5, move: 0, forced: -2 }, health: { good: 0.3, watch: -0.3, caution: -1.5 } }, ev: 0.5 },
+  biz: { th: 'ทำธุรกิจ / ลงทุนร่วมกัน', icon: '💼', types: ['friend', 'sibling', 'partner', 'spouse', 'partner_biz', 'family'],
+    items: { business: { grow: 2, steady: 0.5, hold: -2 }, money: { in: 1.5, keep: 0.5, leak: -2 }, work: { rise: 1, steady: 0, pressure: -1 } }, ev: 0.5 },
+  marry: { th: 'แต่งงาน / วางแผนมีลูก', icon: '💍', types: ['partner', 'spouse'],
+    items: { health: { good: 1, watch: 0, caution: -2 }, home: { improve: 1.5, stay: 0.5, move: 0, forced: -1.5 }, money: { in: 0.5, keep: 0.5, leak: -1 } }, ev: 1.5 },
+  travel: { th: 'เดินทางไกลด้วยกัน', icon: '✈️', types: ['friend', 'family', 'sibling', 'partner', 'spouse', 'partner_biz'],
+    items: { travel: { go: 2, normal: 0.5, careful: -2 }, health: { good: 0.5, watch: -0.3, caution: -2 } }, ev: 0 },
+  talk: { th: 'คุยเรื่องสำคัญ / เคลียร์ใจ', icon: '💬', types: ['friend', 'family', 'sibling', 'partner', 'spouse', 'partner_biz'],
+    items: { work: { pressure: -1, steady: 0, rise: 0.5 }, health: { caution: -1, watch: 0, good: 0.3 } }, ev: 1 },
+  negotiate: { th: 'เจรจา / ตกลงกัน', icon: '🤝', types: ['rival'],
+    items: { work: { pressure: -1, steady: 0, rise: 0.5 }, health: { caution: -1, watch: 0, good: 0.3 }, money: { in: 0.5, keep: 0, leak: -1 } }, ev: 1 },
+};
+const eventsFor = (type) => Object.entries(EVENTS).filter(([, e]) => e.types.includes(type)).map(([id]) => id);
+const SB = { up: 2, good: 1, ok: 0, lop: -1, watch: -1.5, tense: -3 };
+function plan(T, eventId) {
+  const E = EVENTS[eventId];
+  const per = (y, side) => Object.entries(E.items).reduce((t, [k, m]) => t + (m[y.topics[k][side === 'a' ? 'ac' : 'bc']] ?? 0), 0);
+  const rows = T.map((y) => {
+    const a = per(y, 'a'), b = per(y, 'b');
+    let evb = 0;
+    for (const e of y.ev) if (e.code === 'CLASH') evb -= 1.5 * E.ev; else if (e.code === 'SIX' || e.code === 'MEDIATE' || e.code === 'TRINE') evb += 1 * E.ev;
+    const score = (a + b) / 2 + Math.min(a, b) * 0.5 + SB[y.state] + evb;
+    return { year: y.year, animal: y.animal, score: Math.round(score * 10) / 10, state: y.state, a: Math.round(a * 10) / 10, b: Math.round(b * 10) / 10, level: 'ok' };
+  });
+  // จัดระดับแบบสัมพัทธ์ภายในคู่นี้ + เกณฑ์ขั้นต่ำ เพื่อไม่ให้ทุกปีเป็นสีเดียวกัน
+  const sorted = [...rows].sort((x, y) => y.score - x.score || x.year - y.year);
+  sorted.slice(0, 6).forEach((r) => { if (r.score >= 1.5) r.level = 'best'; });
+  [...sorted].reverse().slice(0, 7).forEach((r) => { if (r.score < 1 && r.level !== 'best') r.level = 'avoid'; });
+  return rows;
+}
+
+return { compat, timeline, overlay, plan, eventsFor, EVENTS, TYPES };
+})();
 {
 // ---------------- detailed text content ----------------
 const PURPOSE = 'จัดทำขึ้นเพื่อเป็นศาสตร์ดูดวงพื้นฐานตามหลักปาจื้อ (八字) ใช้เป็นแนวทางวางจังหวะชีวิตด้านการงาน อาชีพ เงิน สุขภาพ ธุรกิจ ที่อยู่อาศัย การเดินทาง และการออมลงทุน ของตัวเองและคนใกล้ตัว เทียบกับจังหวะของโลก ควรใช้วิจารณญาณในการอ่าน ไม่ใช่คำทำนายอนาคตและไม่ได้ตัดสินใจแทนคุณ';
@@ -743,6 +1034,14 @@ const GLOSS = [
     ['fuyin', 'ซ้ำ (伏吟) / ชนสลับ (反吟)', 'ปีหรือเดือนที่เหมือนหรือตรงข้ามกับเสาเกิด เรื่องเก่าวนกลับ หรือเปลี่ยนกะทันหัน'],
     ['score', 'คะแนน', 'ผลรวมของแรงต่างๆ บวก = หนุน ลบ = ฝืน ปี: ≥1.5 หนุน, ≤-2.5 ระวัง เดือน: ≥0.5 หนุน, ≤-2 ระวัง'],
   ]],
+  ['ดวงความสัมพันธ์', [
+    ['pair', 'ดวงความสัมพันธ์', 'เอาดวงเกิดของสองคนมาวางเทียบกัน ดูว่าเข้ากันง่ายแค่ไหน และในแต่ละปีจังหวะชีวิตของทั้งคู่ไปด้วยกันหรือสวนกัน ใช้ได้กับเพื่อน ครอบครัว พี่น้อง แฟน สามี/ภรรยา หุ้นส่วน และคู่แข่ง'],
+    ['palace', 'วังคู่ครอง', 'กิ่งดินของเสาวัน เป็นพื้นที่ของคนใกล้ชิดและชีวิตในบ้าน ปีที่ชนกับวังนี้มักมีเรื่องให้ปรับตัว ปีที่ผสาน (六合) มักอบอุ่นขึ้น'],
+    ['pairscore', 'คะแนนเข้ากันง่าย', 'รวม 5 มุมมอง: นิสัยใจคอ (ก้านวัน) บ้านใจ (กิ่งวัน) ปีนักษัตร ธาตุเติมกัน และบทบาทของเขาในดวงคุณ น้ำหนักเปลี่ยนตามประเภทความสัมพันธ์ เป็นคะแนนความง่ายในการปรับเข้าหากัน ไม่ใช่คะแนนความรัก'],
+    ['pairyear', 'สถานะความสัมพันธ์รายปี', 'ส่งเสริมกัน / เอื้อกัน / ปกติ / ไม่พร้อมกัน (คนหนึ่งดี อีกคนระวัง) / ระวังเล็กน้อย / ตึงเครียด คิดจากดวงปีของทั้งสองคน และการชนหรือผสานของปีนั้นกับวังคู่ครอง'],
+    ['pairplan', 'วางแผนร่วมกัน', 'เลือกเรื่องที่จะทำด้วยกัน แอปเทียบ 25 ปีของคู่นั้นเอง แล้วไฮไลต์ปีที่เหมาะและปีที่ควรเลี่ยง เป็นการจัดอันดับภายในคู่ ไม่ได้แปลว่าต้องทำหรือห้ามทำปีนั้น'],
+    ['rival', 'คู่แข่ง/ศัตรู', 'ใช้มุมกลับ คะแนนคือระดับปะทะ และบอกว่าปีไหนฝ่ายใดได้เปรียบ คำแนะนำเน้นเลี่ยงเผชิญหน้า เก็บหลักฐาน และรักษาระยะ'],
+  ]],
 ];
 const LABELS = [
   ['ดวงตัวเอง', [['support', 'หนุน', 'จังหวะเปิด ลงแรงได้ผล'], ['neutral', 'กลาง', 'ทำตามแผนปกติ'], ['caution', 'ระวัง', 'ชะลอ เก็บสำรอง ไม่เสี่ยงใหญ่']]],
@@ -770,6 +1069,7 @@ function guideView() {
   <section class="card"><h2 class="mt0">วิธีใช้</h2><ol class="steps">
     <li><b>เพิ่มคน</b> แตะชื่อด้านบน → "+ เพิ่มคน" กรอกชื่อ เพศ วันเกิด เวลาเกิด (ไม่ทราบให้ติ๊ก) จังหวัดเกิด และติ๊กยินยอม</li>
     <li><b>วิเคราะห์ดวง</b> ดูธาตุประจำตัว สมดุลธาตุ ด้านเด่น แนวทาง 6 ด้าน และวัยจร 10 ปี</li>
+    <li><b>สัมพันธ์</b> เทียบดวงกับคนในรายชื่อ เลือกว่าเขาเป็นอะไรกับคุณ (เพื่อน ครอบครัว พี่น้อง แฟน สามี/ภรรยา หุ้นส่วน คู่แข่ง) ดูภาพรวม ปีต่อปี และวางแผนเรื่องที่จะทำร่วมกัน ต้องมีอย่างน้อย 2 คนในรายชื่อ</li>
     <li><b>รายวัน</b> ดูดวงวันนี้ ยามมงคล สีเติมพลัง และปฏิทินทั้งเดือน กด ‹ › เพื่อเลื่อนวัน หรือแตะวันในปฏิทิน</li>
     <li><b>รายปี</b> แตะแท่งกราฟหรือเลือกปี ดู 6 ด้านของปีนั้น แตะการ์ดด้านไหนเพื่อดูตารางทีละเดือน</li>
     <li><b>รายเดือน</b> แตะเดือนเพื่อดูรายละเอียด และเปิด "ทำไมได้ผลนี้" เพื่อดูว่าคะแนนมาจากอะไร</li>
@@ -897,6 +1197,173 @@ function dayNote(p, D) {
     <div class="row sb"><span class="sm dim" id="notemsg">${esc(S.noteMsg)}</span><button class="btn2" data-act="savenote" data-v="${D.date}">บันทึก</button></div></section>`;
 }
 
+// ---------------- ดวงความสัมพันธ์ (pair) ----------------
+const PAIRUI = (() => {
+const PS = { tab: 'sum', range: 0, ev: null, with: null, sheet: '' };
+let ME = null;
+const me = () => { const p = currentPerson(); return { ...p, name: p.name || 'ฉัน' }; };
+const ini = (n) => (Array.from(String(n).replace(/^[เแโใไ]/, ''))[0] || '?');
+const others = () => S.people.filter((x) => x.id !== S.current);
+function pairP() {
+  const o = others(); if (!o.length) return null;
+  const x = o.find((y) => y.id === PS.with) || o[0]; PS.with = x.id;
+  const cp = currentPerson();
+  return { ...x, name: x.name || 'ไม่มีชื่อ', type: (cp.pairs && cp.pairs[x.id]) || 'friend' };
+}
+function pairGet() {
+  ME = me(); const P = pairP(); if (!P) return null;
+  const k = 'pair:' + JSON.stringify([ME.date, ME.time, ME.gender, ME.longitude, ME.name, P.date, P.time, P.gender, P.longitude, P.name, P.type]);
+  if (!S.cache.has(k)) S.cache.set(k, { c: PAIR.compat(ME, P, P.type), t: PAIR.timeline(ME, P, P.type), o: PAIR.overlay(ME, P) });
+  return S.cache.get(k);
+}
+const COL={good:'#3F9A5D',mid:'#D3A12A',care:'#C9573D'};
+const TAGC={support:'#3F9A5D',neutral:'#B9B2A3',caution:'#C9573D'};
+const STL={up:'ส่งเสริมกัน',good:'เอื้อกัน',ok:'ปกติ',lop:'ไม่พร้อมกัน',watch:'ระวังเล็กน้อย',tense:'ตึงเครียด'};
+const STL_R={up:'ต่างแรงพอกัน',good:'ปะทะน้อย',ok:'ปกติ',lop:'มีฝ่ายได้เปรียบ',watch:'เริ่มขัดกัน',tense:'ปะทะแรง'};
+const BASE={up:'ทั้งสองฝ่ายมีแรงหนุนพร้อมกัน เป็นปีที่เดินหน้าไปด้วยกันได้ดี',good:'ภาพรวมเอื้อกัน ทำเรื่องร่วมกันได้ค่อนข้างราบรื่น',ok:'ปีปกติ ไม่มีแรงเด่น ความสัมพันธ์ขึ้นกับการดูแลกันเอง',
+ lop:'ฝ่ายหนึ่งได้แรงหนุน แต่อีกฝ่ายถูกกดดัน จังหวะชีวิตไม่ตรงกัน ฝ่ายที่ไหวกว่าควรช่วยพยุง',watch:'ดวงฝั่งใดฝั่งหนึ่งหรือเหตุการณ์ของปีนี้ตึงเล็กน้อย ลดเรื่องใหญ่และลดการเถียง',tense:'ทั้งคู่และเหตุการณ์ของปีกระทบพร้อมกัน ระวังอารมณ์ เงิน สุขภาพ และชะลอการตัดสินใจใหญ่'};
+const TAIL={
+ friend:{pos:'ชวนกันทำกิจกรรมใหม่ๆ เดินทางด้วยกัน หรือต่อยอดงานร่วมกันได้',mid:'นัดเจอสม่ำเสมอ ไม่ต้องฝืนทำอะไรใหญ่',neg:'เว้นระยะ อย่ายืมเงินหรือสัญญาใหญ่ในปีนี้ ฟังกันมากกว่าตัดสิน'},
+ family:{pos:'เหมาะคุยเรื่องใหญ่ในบ้าน ดูแลสุขภาพพ่อแม่ หรือวางแผนร่วมกัน',mid:'ดูแลตามปกติ ใส่ใจเรื่องเล็กๆ',neg:'ระวังคำพูดที่ทำให้เสียใจ เลี่ยงเรื่องเงินและมรดก ฝากใจด้วยการกระทำเล็กๆ'},
+ sibling:{pos:'เหมาะทำเรื่องร่วมกัน เช่น ดูแลพ่อแม่ ลงทุนเล็กๆ ด้วยกัน',mid:'ติดต่อกันตามปกติ',neg:'เลี่ยงเปรียบเทียบและเรื่องเงินให้ยืม พูดตรงแต่ไม่กดกัน'},
+ partner:{pos:'เหมาะเดินทางด้วยกัน เปิดตัว หรือก้าวไปอีกขั้น',mid:'ใช้เวลาคุณภาพ สื่อสารสม่ำเสมอ',neg:'เลี่ยงตัดสินใจเรื่องใหญ่ เช่น ย้ายมาอยู่ด้วยกัน กู้ร่วม หรือเลิกกันตอนอารมณ์แรง'},
+ spouse:{pos:'เหมาะเรื่องบ้าน ซื้อ/ย้าย วางแผนลูกหรือเงินระยะยาว',mid:'ดูแลบ้านและเงินตามแผนเดิม',neg:'ชะลอเรื่องซื้อใหญ่ กู้ร่วม หรือย้ายบ้าน คุยกันเมื่อใจเย็น และตรวจสุขภาพทั้งคู่'},
+ partner_biz:{pos:'เหมาะขยายงาน ลงทุนร่วม หรือเปิดสาขา',mid:'ทำตามแผน เช็กบัญชีสม่ำเสมอ',neg:'ทำสัญญาเป็นลายลักษณ์อักษร ชะลอการลงทุนใหม่ แยกบัญชีให้ชัด'},
+ rival:{pos:'ทั้งคู่แรงพอกัน ปะทะตรงๆ ไม่คุ้ม เจรจาหรือหาทางอยู่ร่วมกันดีกว่า',mid:'ไม่มีแรงเด่น เก็บข้อมูลและรักษาระยะ',neg:'เลี่ยงเผชิญหน้า เก็บหลักฐาน ไม่ตอบโต้ด้วยอารมณ์ และไม่ทำสิ่งที่ผิดกฎหมาย'}};
+const TXT={
+ heart:{what:'ก้านวัน (ตัวอักษรบนของเสาวัน) คือ "ตัวตน" ของแต่ละคน ดูว่าสองก้านเข้ากันแบบไหน บอกนิสัยใจคอและวิธีคุยกัน',
+  CODE:{COMBINE:'ดึงดูดกันเป็นพิเศษ (ก้านรวม) รู้สึกเข้าหากันง่าย แต่อย่าให้ความสนิทบังปัญหาจริง',CLASH:'นิสัยปะทะกันตรงๆ ต่างคนต่างมีความเห็นแรง ถ้าเว้นเวลาให้ใจเย็น จะกลายเป็นแรงท้าทายกัน',SAME:'ธาตุเดียวกัน เข้าใจกันเร็ว คิดคล้ายกัน แต่ถ้าไม่มีใครยอมก่อนก็ดื้อใส่กัน',GEN_OUT:'ฝ่ายหนึ่งเป็นผู้ให้ อีกฝ่ายเป็นผู้รับพลัง ระวังเหนื่อยฝ่ายเดียว',GEN_IN:'อีกฝ่ายหนุนคุณ รู้สึกได้รับการดูแล',CTRL_OUT:'คุณเป็นฝ่ายกำกับ/ชี้นำ ระวังกลายเป็นสั่ง',CTRL_IN:'อีกฝ่ายมีแรงกดต่อคุณมากกว่า ต้องคุยให้ชัดว่าอะไรรับได้'}},
+ palace:{what:'กิ่งวัน (ตัวอักษรล่างของเสาวัน) คือ "วังคู่ครอง" พื้นที่ของความสัมพันธ์ใกล้ชิดและชีวิตในบ้าน',
+  CODE:{SIX:'กิ่งวันผสานกัน (六合) อยู่ด้วยกันลงตัว มีความผูกพัน',TRINE:'อยู่กลุ่มเดียวกัน (三合) ไปทางเดียวกันง่าย ทำเป้าหมายร่วมกันได้ดี',CLASH:'กิ่งวันชนกัน (沖) ตื่นเต้นแต่ขัดกันง่าย แยกเวลาส่วนตัวช่วยลดแรงชน',HARM:'กระทบกระทั่งเล็กๆ เรื่องใจน้อยหรือเข้าใจผิด',PUNISH:'เสียดสีเรื่องวิธีทำ มักเถียงเรื่องหยุมหยิม',SAME:'กิ่งวันเหมือนกัน เหมือนกระจกของกันและกัน',NONE:'ไม่มีแรงเด่น ความสัมพันธ์ขึ้นกับการปรับเข้าหากันมากกว่าดวง'}},
+ zodiac:{what:'กิ่งปีเกิด (นักษัตร) บอกภาพรวมด้านสังคม ครอบครัว และมุมมองต่อโลก น้ำหนักน้อยกว่ากิ่งวัน',
+  CODE:{SIX:'นักษัตรผสานกัน ครอบครัวสองฝ่ายมักเข้ากันได้',TRINE:'นักษัตรอยู่กลุ่มเดียวกัน มองโลกคล้ายกัน',CLASH:'นักษัตรชนกัน ค่านิยมต่างกัน',HARM:'กระทบกระทั่งเล็กน้อยกับคนรอบข้าง',PUNISH:'เสียดสีเรื่องวิธีคิด',SAME:'ปีนักษัตรเดียวกัน',NONE:'ไม่มีแรงเด่น ตัดเรื่องนี้ออกจากการตัดสินใจได้'}},
+ fill:{what:'ดูว่าธาตุเด่นของเขาตรงกับธาตุที่ผังคุณต้องการแค่ไหน และกลับกัน ยิ่งเติมกันยิ่งอยู่ด้วยแล้วมีแรง',CODE:{FILL:'คะแนนสูง = อยู่ด้วยแล้วรู้สึกมีแรง คะแนนต่ำ = ต้องหาสมดุลจากที่อื่น เช่น สีมงคล กิจกรรม สถานที่'}},
+ role:{what:'ดูว่าธาตุตัวตนของเขาเป็น "บทบาท" อะไรในผังของคุณ เช่น ธาตุหนุน ธาตุเพื่อน หรือดาวคู่ครอง',CODE:{ROLE:'บทบาทนี้เป็นภาพเชิงสัญลักษณ์ ไม่ได้แปลว่าคนนี้ดีหรือไม่ดี ใช้ประกอบมุมมองอื่นๆ'}}};
+const BR_ICON={SIX:['合','#E3F1E6'],TRINE:['三','#E3F1E6'],CLASH:['沖','#F8DFD8'],HARM:['害','#F5ECD3'],PUNISH:['刑','#F5ECD3'],SAME:['＝','#ECE7DD']};
+const POSTH={year:'ปีเกิด',month:'เดือนเกิด',day:'วันเกิด',hour:'ชั่วโมงเกิด'};
+const wpct=(t)=>PAIR.TYPES[t].w.map(x=>Math.round(x*100));
+function ring(v,l){const r=56,c=2*Math.PI*r;return `<svg width="132" height="132" viewBox="0 0 132 132"><circle cx="66" cy="66" r="${r}" fill="none" stroke="#ECE7DD" stroke-width="12"/><circle cx="66" cy="66" r="${r}" fill="none" stroke="${COL[l]}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${c*v/100} ${c}" transform="rotate(-90 66 66)"/></svg>`;}
+const bw=(sc)=>Math.max(6,Math.min(100,(sc+4)*10));
+function yearText(t,y,P){
+  const pos=y.state==='up'||y.state==='good',neg=['lop','watch','tense'].includes(y.state);
+  let h=BASE[y.state];
+  if(y.state==='lop'){const sup=y.a.tag==='support'?ME.name:P.name,cau=y.a.tag==='support'?P.name:ME.name;h=`${sup} ได้แรงหนุน แต่ ${cau} ถูกกดดัน จังหวะชีวิตไม่ตรงกัน ฝ่ายที่ไหวกว่าควรช่วยพยุง`;}
+  let tail=TAIL[t][pos?'pos':neg?'neg':'mid'];
+  if(t==='rival'&&y.adv){const w=y.adv==='A'?ME.name:P.name;h=`${w} ได้เปรียบในปีนี้ (ดวงปีสูงกว่าอย่างชัดเจน) ฝ่ายเสียเปรียบมักตั้งรับ`;tail=y.adv==='A'?'คุณมีแรงมากกว่า แต่ควรใช้เจรจาหรือรักษาระยะ ไม่ใช่ตอบโต้ให้เรื่องบานปลาย':'อีกฝ่ายแรงกว่า ปีนี้เลี่ยงเผชิญหน้า เก็บหลักฐาน และเน้นดูแลตัวเอง';}
+  return [h,tail];
+}
+const CA='#B23A0E',CB='#3346A0',STC={up:'#3F9A5D',good:'#9CCBA8',ok:'#DDD6C8',lop:'#E6C46A',watch:'#E6C46A',tense:'#C9573D'};
+function elBars(O){
+  const nm=['ไม้','ไฟ','ดิน','ทอง','น้ำ'],cl=['#4C9A5B','#D0522A','#B8903E','#8C95A3','#3E6FB0'];
+  return nm.map((n,e)=>`<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><b><span style="color:${cl[e]}">●</span> ${n}</b><span class="muted">${O.A.pct[e]}% · ${O.B.pct[e]}%</span></div>
+   <div class="mb"><i style="width:${Math.min(100,O.A.pct[e]*2.2)}%;background:${CA}"></i></div><div class="mb"><i style="width:${Math.min(100,O.B.pct[e]*2.2)}%;background:${CB}"></i></div></div>`).join('');
+}
+function ovHtml(D,P){const ME_=ME;let h='';const O=D.o;
+
+    const row=(k)=>`<tr><th>${POSTH[k]}</th><td>${O.A[k]?pil(O.A[k]):'—'}</td><td>${O.B[k]?pil(O.B[k]):'—'}</td></tr>`;
+    h+=`<h2>เทียบธาตุของสองคน</h2><div class="card"><div class="muted" style="display:flex;gap:14px"><span><b style="color:${CA}">●</b> ${esc(ME.name)}</span><span><b style="color:${CB}">●</b> ${esc(P.name)}</span></div>${elBars(D.c)}<p class="muted" style="margin:6px 0 0">ธาตุที่คนหนึ่งมากและอีกคนน้อย มักเป็นสิ่งที่เติมให้กัน ธาตุที่ทั้งคู่มากเหมือนกันมักเป็นจุดที่เข้าใจกัน หรือแข่งกัน</p></div><h2>เสาทั้ง 4 วางเทียบกัน</h2><div class="card"><table class="otb"><tr><th></th><th>${esc(ME.name)}</th><th>${esc(P.name)}</th></tr>${['year','month','day','hour'].map(row).join('')}</table></div>
+     <h2>จุดที่ดวงสองคนชนกัน/ผสานกัน</h2><div class="card">`;
+    if(!O.cells.length&&!O.stems.length)h+=`<p class="muted" style="margin:0">ไม่พบแรงผสาน/ชนที่เด่นระหว่างเสา</p>`;
+    O.cells.forEach(c=>{const ic=BR_ICON[c.code]||['·','#ECE7DD'];h+=`<div class="rl"><i style="background:${ic[1]}">${ic[0]}</i><div><b>${POSTH[c.i]} ${esc(ME.name)} (${c.a}) × ${POSTH[c.j]} ${esc(P.name)} (${c.b})</b><br><span class="muted">${esc(c.th)}${c.i==='day'&&c.j==='day'?' · วังคู่ครองของทั้งคู่':''}</span></div></div>`;});
+    O.stems.forEach(c=>{h+=`<div class="rl"><i style="background:${c.code==='COMBINE'?'#E3F1E6':'#F8DFD8'}">${c.code==='COMBINE'?'合':'冲'}</i><div><b>ก้าน${POSTH[c.i]} × ก้าน${POSTH[c.j]}</b><br><span class="muted">${esc(c.th)}</span></div></div>`;});
+    h+=`</div><p class="muted">ยิ่งจุดที่เกิดที่ "วัน × วัน" ยิ่งสำคัญที่สุด จุดที่เกิดที่ "ปี × ปี" ส่งผลน้อยกว่า</p>`;
+  
+  return h;}
+function view(){ME=me();
+  const D=pairGet(),P=pairP();
+  let h=`<h2>🔗 ดวงความสัมพันธ์</h2><p class="muted" style="margin:-6px 0 0">เทียบดวงของ ${esc(ME.name)} กับคนในรายชื่อ ดูความเข้ากันและจังหวะชีวิตรายปี</p>`;
+  if(!D){h+=`<div class="card"><p style="margin:0 0 10px">ต้องมีอย่างน้อย 2 คนในรายชื่อ เพิ่มวันเกิดของคนที่อยากเทียบดวงได้เลย</p><button class="btn" data-act="p:add">＋ เพิ่มคนที่ต้องการเทียบดวง</button></div>`;return '<div class="pr">'+h+'</div>';}
+  const C=D.c,T=D.t,ty=P.type,rv=ty==='rival';
+  h+=`<button class="pick" data-act="p:picker"><span class="pk"><small>เทียบกับ</small><b>${esc(P.name)}</b></span><span class="pk"><small>เขาเป็น</small><b>${PAIR.TYPES[ty].icon} ${PAIR.TYPES[ty].th}</b></span><span class="car">▾</span></button>`;
+  const cnt=(f)=>T.filter(f).length;
+  h+=`<div class="card phero"><div class="ppair"><div class="av">${esc(ini(ME.name))}</div><span style="font-size:22px">${PAIR.TYPES[ty].icon}</span><div class="av b">${esc(ini(P.name))}</div></div>
+   <div class="ring">${ring(C.overall,C.level)}<b>${C.overall}<small>${rv?'ระดับปะทะ':'เข้ากันง่าย'}</small></b></div>
+   <span class="pill ${C.level}">${C.level_th}</span>
+   <p class="muted" style="margin:10px 0 0">${esc(ME.name)} × ${esc(P.name)} · ${PAIR.TYPES[ty].th}<br>25 ปีข้างหน้า: ปีเอื้อกัน ${cnt(y=>y.state==='up'||y.state==='good')} · ปกติ ${cnt(y=>y.state==='ok')} · ต้องระวัง ${cnt(y=>['lop','watch','tense'].includes(y.state))} ปี</p></div>
+   <div class="tabs">${[['sum','ภาพรวม'],['yr','ปีต่อปี'],['pl','วางแผน']].map(([k,l])=>`<button class="${PS.tab===k?'on':''}" data-act="p:tab" data-v="${k}">${l}</button>`).join('')}</div>`;
+  if(PS.tab==='sum'){
+    h+=`<h2>5 มุมมอง <span class="muted">(แตะเพื่อดูรายละเอียด)</span></h2><p class="muted" style="margin:0">น้ำหนักสำหรับ "${PAIR.TYPES[ty].th}" เน้น${PAIR.TYPES[ty].tail}</p>`;
+    C.dims.forEach((d,i)=>{const sc=rv?100-d.score:d.score,lv=rv?(sc>=55?'care':sc>=40?'mid':'good'):d.level;
+     h+=`<button class="pdim" data-act="p:dim" data-v="${i}"><div class="ptop"><span class="ic">${d.icon}</span><div class="t"><b>${d.title}</b><small>${d.sub} · น้ำหนัก ${wpct(ty)[i]}%</small></div><span class="pill ${lv}">${sc}</span></div>
+     <div class="bar"><i class="${lv}" style="width:${sc}%"></i></div><div class="muted">${esc(d.rel)} <span class="more">· ดูเพิ่ม ›</span></div></button>`;});
+    const best=[...T].sort((a,b)=>b.pts-a.pts).slice(0,3),worst=[...T].sort((a,b)=>a.pts-b.pts).slice(0,3),sh=T.filter(y=>y.shift.length);
+    const chipY=(y)=>`<button class="tag ${y.state}" style="border:0;min-height:36px;padding:0 12px" data-act="p:year" data-v="${y.year}">${y.year} ${y.animal}</button>`;
+    h+=`<h2>จุดเด่นของ 25 ปี</h2><div class="card"><b>${rv?'ปีที่ปะทะน้อยที่สุด':'ปีที่ดีที่สุดสำหรับกัน'}</b><div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px">${best.map(chipY).join('')}</div>
+     <b>${rv?'ปีที่ปะทะแรงที่สุด':'ปีที่ต้องระวัง'}</b><div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px">${worst.map(chipY).join('')}</div>
+     <b>ปีเปลี่ยนจังหวะ 10 ปี</b><p class="muted" style="margin:6px 0 0">${sh.length?sh.map(y=>`${y.year} (${y.shift.map(esc).join(', ')})`).join(' · '):'ไม่มี'} <br>ปีที่ใครสักคนเข้าวัยจรใหม่ ชีวิตมักเปลี่ยนจังหวะ ควรทบทวนบทบาทระหว่างกัน</p></div>`;
+    h+=ovHtml(D,P);
+  }
+  if(PS.tab==='yr'){
+    const list=T.filter(y=>PS.range===0?y.year<=2035:y.year>2035);
+    h+=`<div class="seg2"><button class="${PS.range===0?'on':''}" data-act="p:range" data-v="0">2026–2035</button><button class="${PS.range===1?'on':''}" data-act="p:range" data-v="1">2036–2050</button></div>
+     <div class="muted" style="display:flex;gap:12px;flex-wrap:wrap"><span><b style="color:${CA}">●</b> ${esc(ME.name)} (แท่งบน)</span><span><b style="color:${CB}">●</b> ${esc(P.name)} (แท่งล่าง)</span><span>สีแท่ง: เขียว=หนุน เทา=กลาง แดง=ระวัง</span></div>`;
+    list.forEach(y=>{const st=rv?STL_R[y.state]:STL[y.state];
+     h+=`<button class="yr" data-act="p:year" data-v="${y.year}"><div><b>${y.year}</b><small>${y.animal} ${y.pillar}</small></div>
+      <div><div class="mb"><i style="width:${bw(y.a.score)}%;background:${TAGC[y.a.tag]}"></i></div><div class="mb"><i style="width:${bw(y.b.score)}%;background:${TAGC[y.b.tag]};opacity:.75"></i></div>
+      <small>${y.ev.length?esc(y.ev[0].th):y.shift.length?'เปลี่ยนวัยจร '+y.shift.map(esc).join(', '):'ไม่มีเหตุเด่น'}</small></div><span class="tag ${y.state}">${y.adv&&rv?'ได้เปรียบ '+(y.adv==='A'?esc(ME.name):esc(P.name)):st}</span></button>`;});
+  }
+  if(PS.tab==='pl'){
+    const ids=PAIR.eventsFor(ty);if(!PS.ev||!ids.includes(PS.ev))PS.ev=ids[0];
+    const E=PAIR.EVENTS[PS.ev],PL=PAIR.plan(T,PS.ev),byS=[...PL].sort((x,y)=>y.score-x.score||x.year-y.year);
+    const best=PL.filter(x=>x.level==='best').sort((x,y)=>y.score-x.score).slice(0,3),worst=PL.filter(x=>x.level==='avoid').sort((x,y)=>x.score-y.score).slice(0,3);
+    const chipP=(x)=>`<button class="tag ${x.level==='best'?'good':'tense'}" style="border:0;min-height:36px;padding:0 12px" data-act="p:year" data-v="${x.year}">${x.year} ${x.animal}</button>`;
+    const top=best[0],yy=top&&T.find(z=>z.year===top.year);
+    const TN={home:'ที่อยู่',money:'เงิน',health:'สุขภาพ',work:'งาน',business:'ธุรกิจ',travel:'เดินทาง'};
+    h+=`<button class="pick" data-act="p:evpick"><span class="pk"><small>เรื่องที่จะทำร่วมกัน</small><b>${E.icon} ${E.th}</b></span><span class="car">▾</span></button>
+     <div class="card"><b>ปีที่เหมาะที่สุด</b><div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px">${best.length?best.map(chipP).join(''):'<span class="muted">ไม่มีปีที่เด่นชัด</span>'}</div>
+     <b>ปีที่ควรเลี่ยง</b><div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0">${worst.length?worst.map(chipP).join(''):'<span class="muted">ไม่มี</span>'}</div></div>
+     <div class="pg">${PL.map(x=>`<button class="${x.level}" data-act="p:year" data-v="${x.year}"><b>${x.year}</b>${x.level==='best'?'เหมาะ':x.level==='avoid'?'เลี่ยง':'พอได้'}</button>`).join('')}</div>
+     <div class="plg"><span><i style="background:#D3EBD9;outline:1px solid #3F9A5D"></i>เหมาะที่สุด</span><span><i style="background:#ECE7DD"></i>พอได้</span><span><i style="background:#F8DFD8"></i>ควรเลี่ยง</span></div>`;
+    if(yy)h+=`<div class="card"><b>ทำไมปี ${top.year} จึงเด่น</b><p style="margin:6px 0 0;font-size:14px">${Object.keys(E.items).map(k=>`${TN[k]}: ${esc(ME.name)} <b>${esc(yy.topics[k].a||'-')}</b> · ${esc(P.name)} <b>${esc(yy.topics[k].b||'-')}</b>`).join('<br>')}<br>ความสัมพันธ์ปีนั้น: <b>${rv?STL_R[yy.state]:STL[yy.state]}</b></p></div>`;
+    h+=`<p class="muted">จัดอันดับเทียบกันเองภายใน 25 ปีของคู่นี้ ปี "เหมาะที่สุด" ไม่ได้แปลว่าต้องทำปีนั้น และปี "ควรเลี่ยง" ไม่ได้แปลว่าห้ามทำ ใช้ประกอบกับสถานการณ์จริง เช่น เงินและความพร้อม</p>`;
+  }
+  h+=`<p class="note">จัดทำขึ้นเพื่อเป็นศาสตร์ดูดวงพื้นฐาน ควรใช้วิจารณญาณในการอ่าน ไม่ใช่คำทำนายความสัมพันธ์ ไม่ควรใช้ตัดสินใจเรื่องใหญ่ เช่น แต่งงาน เลิกกัน หรือการลงทุนร่วม เพียงอย่างเดียว</p>`;
+  return '<div class="pr">'+h+'</div>';
+}
+const pil=(p)=>`<b>${STEMS[p[0]]}${BRANCHES[p[1]]}</b>`;
+function open(html){PS.sheet=`<div class="grab"></div><button class="x" data-act="close" aria-label="ปิด">✕</button>`+html;S.panel='pair';render();const s=document.querySelector('.sheet');if(s)s.scrollTop=0;}
+
+function dimSheet(i){const D=pairGet(),C=D.c,d=C.dims[i],P=pairP(),T=TXT[d.id];
+  open(`<h2 style="margin-top:0">${d.icon} ${d.title}</h2><span class="pill ${d.level}">${d.level_th} · ${d.score}/100</span>
+   <div class="cmp"><div><small>${esc(ME.name)}</small><b>${esc(d.a)}</b></div><div><small>${esc(P.name)}</small><b>${esc(d.b||'—')}</b></div></div>
+   <p><b>ผลที่ได้:</b> ${esc(d.rel)}</p><p>${T.CODE[d.code]||''}</p>
+   <p class="muted"><b>เรื่องนี้ดูอะไร:</b> ${T.what}</p><button class="btn ghost" data-act="close">ปิด</button>`);}
+function yearSheet(yr){const D=pairGet(),P=pairP(),y=D.t.find(z=>z.year===yr),ty=P.type,rv=ty==='rival';
+  const [h,tail]=yearText(ty,y,P);
+  const person=(n,x)=>`<div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px"><b>${esc(n)}</b><br><span class="tag ${x.tag==='support'?'good':x.tag==='caution'?'tense':'ok'}">${x.label}</span> <small class="muted">คะแนน ${x.score}</small><br><small class="muted">จร ${x.luck}<br>${x.factors.map(esc).join('<br>')}</small></div>`;
+  const rows=[['work','การงาน'],['money','เงิน'],['health','สุขภาพ'],['home','ที่อยู่'],['travel','เดินทาง'],['business','ธุรกิจ']].map(([k,l])=>`<tr><td>${l}</td><td>${esc(y.topics[k].a||'-')}</td><td>${esc(y.topics[k].b||'-')}</td></tr>`).join('');
+  open(`<h2 style="margin-top:0">${y.year} · ปี${y.animal} ${y.pillar}</h2><span class="tag ${y.state}">${rv?STL_R[y.state]:STL[y.state]}</span>
+   <p>${h}</p><p><b>${rv?'แนวทางรับมือ':'ควรทำ'}:</b> ${tail}</p>
+   <div class="two" style="margin:10px 0">${person(ME.name,y.a)}${person(P.name,y.b)}</div>
+   ${y.ev.length?`<b>เหตุการณ์ระหว่างปีกับดวงของคุณสองคน</b>${y.ev.map(e=>`<div class="rl"><i style="background:${e.code==='CLASH'||e.code==='HARM'?'#F8DFD8':'#E3F1E6'}">${e.code==='CLASH'?'沖':e.code==='HARM'?'害':'合'}</i><div>${esc(e.th)}</div></div>`).join('')}`:'<p class="muted">ปีนี้ไม่มีแรงชน/ผสานกับวังคู่ครองของทั้งสองฝ่าย</p>'}
+   ${y.shift.length?`<p><b>เปลี่ยนวัยจร:</b> ${y.shift.map(esc).join(', ')} เข้าสู่วัยจรใหม่ ชีวิตมักเปลี่ยนจังหวะ</p>`:''}
+   <b>เทียบ 6 ด้านของปีนี้</b><table class="tp"><tr><th></th><th>${esc(ME.name)}</th><th>${esc(P.name)}</th></tr>${rows}</table>
+   <button class="btn ghost" data-act="close">ปิด</button>`);}
+function pickerSheet(){const P=pairP();
+  open(`<h2 style="margin-top:0">เลือกคนและความสัมพันธ์</h2><p class="muted" style="margin:4px 0">คนที่เทียบด้วย</p>
+   ${others().map((p)=>`<button class="opt ${p.id===P.id?'on':''}" data-act="p:pickp" data-v="${esc(p.id)}"><span>${esc(p.name||'ไม่มีชื่อ')}</span><span>${p.id===P.id?'✓':''}</span></button>`).join('')}
+   <button class="opt" data-act="p:add" style="border-style:dashed;color:var(--rose)"><span>＋ เพิ่มคนใหม่ในรายชื่อ</span></button>
+   <p class="muted" style="margin:14px 0 4px">เขาเป็น...ของคุณ</p>
+   ${Object.entries(PAIR.TYPES).map(([k,v])=>`<button class="opt ${k===P.type?'on':''}" data-act="p:type" data-v="${k}"><span>${v.icon}</span><span style="margin:0;color:inherit">${v.th}</span><span>${k===P.type?'✓':''}</span></button>`).join('')}
+   <button class="btn" data-act="close">เสร็จ</button>`);}
+function evSheet(){const P=pairP();
+  open(`<h2 style="margin-top:0">เลือกเรื่องที่จะทำร่วมกัน</h2>${PAIR.eventsFor(P.type).map(id=>`<button class="opt ${id===PS.ev?'on':''}" data-act="p:evset" data-v="${id}"><span>${PAIR.EVENTS[id].icon}</span><span style="margin:0;color:inherit">${PAIR.EVENTS[id].th}</span><span>${id===PS.ev?'✓':''}</span></button>`).join('')}<button class="btn" data-act="close">เสร็จ</button>`);}
+
+async function click(act, v) {
+  if (act === 'picker') pickerSheet();
+  else if (act === 'pickp') { PS.with = v; pickerSheet(); }
+  else if (act === 'type') { const cp = currentPerson(); const P = pairP(); cp.pairs = { ...(cp.pairs || {}), [P.id]: v }; await save(); pickerSheet(); }
+  else if (act === 'add') { S.addFor = 'pair'; S.panel = 'form'; S.err = ''; render(); }
+  else if (act === 'tab') { PS.tab = v; render(); }
+  else if (act === 'range') { PS.range = +v; render(); }
+  else if (act === 'year') yearSheet(+v);
+  else if (act === 'dim') dimSheet(+v);
+  else if (act === 'evpick') evSheet();
+  else if (act === 'evset') { PS.ev = v; evSheet(); }
+}
+return { view, click, sheet: () => PS.sheet, setWith: (id) => { PS.with = id; } };
+})();
+
 // ---------------- app (engine + content.js + guide.js inlined above) ----------------
 const PROVINCES = [['', 'ไม่ระบุ (ใช้เวลานาฬิกา)'], ['100.50', 'กรุงเทพฯ / ภาคกลาง'], ['98.99', 'เชียงใหม่'], ['98.39', 'ภูเก็ต'],
   ['99.33', 'สุราษฎร์ธานี'], ['99.96', 'นครศรีธรรมราช'], ['100.47', 'สงขลา / หาดใหญ่'], ['100.26', 'พิษณุโลก'], ['100.98', 'ชลบุรี'],
@@ -982,6 +1449,7 @@ function render() {
     if (!S.year) { const [y, m] = defaultYM(R); S.year = y; S.month = m; }
     if (S.view === 'profile') body = profileView(p, R);
     else if (S.view === 'day') body = dayView(p, R);
+    else if (S.view === 'pair') body = PAIRUI.view();
     else {
       const Y = R.annual.find((a) => a.year === S.year);
       const months = R.monthly.filter((m) => m.chinese_year === S.year);
@@ -1009,7 +1477,7 @@ function header(p) {
       <span class="who-t"><b>${p ? esc(p.name || 'ไม่มีชื่อ') : 'เพิ่มคน'}</b><small>${p ? esc(fmtBirth(p)) : 'ยังไม่มีข้อมูล'}</small></span>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </button><button class="gbtn ${S.view === 'guide' ? 'on' : ''}" data-act="view" data-v="guide">📖 คู่มือ</button></div>
-    ${p ? `<div class="wrap"><div class="seg" role="tablist">${tab('profile', 'วิเคราะห์')}${tab('day', 'รายวัน')}${tab('me', 'รายปี')}${tab('world', 'โลก')}</div></div>` : ''}</header>`;
+    ${p ? `<div class="wrap"><div class="seg" role="tablist">${tab('profile', 'วิเคราะห์')}${tab('day', 'รายวัน')}${tab('me', 'รายปี')}${tab('pair', 'สัมพันธ์')}${tab('world', 'โลก')}</div></div>` : ''}</header>`;
 }
 
 // ---------- profile (analysis) ----------
@@ -1357,6 +1825,7 @@ function onboarding() {
 }
 function panelHtml() {
   if (!S.panel) return '';
+  if (S.panel === 'pair') return `<div class="scrim" data-act="close"></div><section class="sheet pr" role="dialog" aria-modal="true" aria-label="ดวงความสัมพันธ์">${PAIRUI.sheet()}</section>`;
   const body = S.panel === 'people' ? peoplePanel() : formPanel();
   return `<div class="scrim" data-act="close"></div><section class="sheet" role="dialog" aria-modal="true" aria-label="${S.panel === 'people' ? 'รายชื่อคน' : 'เพิ่มวันเกิด'}">${body}</section>`;
 }
@@ -1414,6 +1883,7 @@ function updatePreview() {
 app.addEventListener('click', async (e) => {
   const el = e.target.closest('[data-act]'); if (!el) return;
   const act = el.dataset.act, v = el.dataset.v;
+  if (act.startsWith('p:')) { await PAIRUI.click(act.slice(2), v); return; }
   if (act === 'term') { S.view = 'guide'; S.term = v; render(); return; }
   if (act === 'dstep') { S.day = clampDay(addDays(S.day, +v)); S.noteMsg = ''; render(); return; }
   if (act === 'dtoday') { S.day = clampDay(isoLocal(new Date())); S.noteMsg = ''; render(); return; }
@@ -1428,8 +1898,8 @@ app.addEventListener('click', async (e) => {
   else if (act === 'month') { S.month = v; render(); }
   else if (act === 'topic') { S.topic = v; render(); }
   else if (act === 'people') { S.panel = 'people'; render(); }
-  else if (act === 'add') { S.panel = 'form'; S.err = ''; render(); }
-  else if (act === 'close') { S.panel = null; render(); }
+  else if (act === 'add') { S.panel = 'form'; S.err = ''; S.addFor = null; render(); }
+  else if (act === 'close') { S.panel = null; S.addFor = null; render(); }
   else if (act === 'pick') { S.current = v; S.panel = null; S.view = 'profile'; S.year = null; await save(); render(); window.scrollTo({ top: 0 }); }
   else if (act === 'savenote') {
     const p = currentPerson(); const txt = document.getElementById('note').value.trim();
@@ -1480,10 +1950,12 @@ app.addEventListener('submit', async (e) => {
   if (!fd.get('consent')) return fail('ต้องได้รับความยินยอมจากเจ้าของวันเกิดก่อนบันทึก');
   try { natalChart(p); } catch (x) { return fail(x.message); }
   p.id = 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-  S.people.push(p); S.current = p.id; S.panel = null; S.year = null; S.view = 'profile'; S.err = '';
+  S.people.push(p); S.panel = null; S.err = '';
+  if (S.addFor === 'pair' && S.current) { PAIRUI.setWith(p.id); S.view = 'pair'; S.addFor = null; }
+  else { S.current = p.id; S.year = null; S.view = 'profile'; }
   await save(); render(); window.scrollTo({ top: 0 });
 });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && S.panel) { S.panel = null; render(); } });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && S.panel) { S.panel = null; S.addFor = null; render(); } });
 
 initStorage();
 
